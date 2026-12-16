@@ -66,6 +66,3 @@ For example if a microbe has 81 energy both microbes will get 40.
 
 I used ChatGPT to help me with understanding the assignment.
 
-AI was used in the development of Microbe.java, PetriDish.java, Main.java, PetriTests.java, README.md and docs/classes.png.
-
-I need to understand how the code works and be able to explain it and make changes to it during the defence.
