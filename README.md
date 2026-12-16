@@ -8,17 +8,19 @@ During each tick the microbes lose some energy. If they have sufficient energy t
 
 The petri dish can also feed the microbes, remove the dead ones and give you information about the population.
 
-## 2. How to compile and run
+## 2. How to run the project
 
-You'll need Java 17 or a later version.
+The project was created and tested using IntelliJ IDEA.
 
-Open the terminal in the project folder and run these commands:
+To run the program:
 
-```bash
-javac -d out src/*.java
-java -cp out Main
-java -cp out PetriTests
-```
+1. Open the project in IntelliJ IDEA.
+2. Make sure Java 17 or a later version is installed.
+3. Open the "Main.java" file.
+4. Click the green Run button next to the "main()" method.
+5. To run the tests, open "PetriTests.java" and click Run.
+
+IntelliJ IDEA will compile and run the files automatically.
 
 ## 3. Screenshots
 
