@@ -64,7 +64,7 @@ For example if a microbe has 81 energy both microbes will get 40.
 
 ## 5. AI use
 
-I used ChatGPT to help me with understanding the assignment, checking the code and spotting any issues. It also helped me to create the test cases, write the README and produce the UML diagram.
+I used ChatGPT to help me with understanding the assignment.
 
 AI was used in the development of Microbe.java, PetriDish.java, Main.java, PetriTests.java, README.md and docs/classes.png.
 
